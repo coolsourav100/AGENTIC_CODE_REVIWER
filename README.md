@@ -301,3 +301,4 @@ If this extension helped you catch security vulnerabilities, please:
 ---
 
 **Built with ❤️ by developers, for developers**# AGENTIC_CODE_REVIWER
+# AGENTIC_CODE_REVIWER
