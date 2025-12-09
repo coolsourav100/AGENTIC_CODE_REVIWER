@@ -1,0 +1,90 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage
+*.lcov
+
+# Dependency directories
+node_modules/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Optional REPL history
+.node_repl_history
+
+# dotenv environment variables file
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+tmp/
+temp/
+
+# TypeScript build
+*.tsbuildinfo
+
+# Next.js
+.next/
+out/
+
+# Nuxt.js
+.nuxt/
+dist/
+
+# Gatsby
+.cache/
+public/
+
+# SvelteKit
+.svelte-kit/
+
+# Vue
+.vite/
+
+# Parcel
+.cache/
+.parcel-cache/
+
+# Expo / React Native
+.expo/
+.expo-shared/
+android/
+ios/
+
+# VS Code settings
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Mac / Windows / Linux system files
+.DS_Store
+Thumbs.db
+
+# Logs from PM2
+.pm2/logs/
+
+# Local testing
+*.local
